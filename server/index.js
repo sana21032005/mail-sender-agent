@@ -149,7 +149,7 @@ app.post('/api/send-email', async (req, res) => {
 // 6. Start server
 // ---------------------------------------------------------------
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
 
   console.log(`Server listening on port ${PORT}`);
 
